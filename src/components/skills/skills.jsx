@@ -99,21 +99,7 @@ const Skills = () => {
             <article className="experience__details">
               <BsPatchCheckFill className="experience__details-icon" />
               <div>
-                <h4>jQuery</h4>
-                <small className="text-light">Intermediate</small>
-              </div>
-            </article>
-            <article className="experience__details">
-              <BsPatchCheckFill className="experience__details-icon" />
-              <div>
                 <h4>SQL</h4>
-                <small className="text-light">Intermediate</small>
-              </div>
-            </article>
-            <article className="experience__details">
-              <BsPatchCheckFill className="experience__details-icon" />
-              <div>
-                <h4>PostgreSQL</h4>
                 <small className="text-light">Intermediate</small>
               </div>
             </article>
@@ -142,13 +128,6 @@ const Skills = () => {
       <BsPatchCheckFill className="experience__details-icon" />
       <div>
         <h4>Google Cloud</h4>
-        <small className="text-light">Basic</small>
-      </div>
-    </article>
-    <article className="experience__details">
-      <BsPatchCheckFill className="experience__details-icon" />
-      <div>
-        <h4>Azure</h4>
         <small className="text-light">Basic</small>
       </div>
     </article>
