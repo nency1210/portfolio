@@ -45,12 +45,12 @@ const About = () => {
           <div>
           <p>
           Hey, I'm Nencyben Patel, a tech enthusiast with a knack for problem-solving. 
-          Armed with a Master's in Applied Computing, I've delved into the intricate world of C, Java, and Python, bringing almost 2 Years of dynamic software development experience.
-                            </p>
-          <p>
-          My journey includes impactful roles at Semper8, where I played a key part in designing user-centric interfaces and delving into JavaScript frontend development. 
-          I've also been part of groundbreaking projects like Uwin Connect and Gro Sense, demonstrating my commitment to innovative and impactful solutions.
-                     </p>
+          Master of Applied Computing graduate from the University of Windsor with approximately 2+ years of combined professional and co-op experience in software development and web application development. Hands-on experience contributing to front-end and back-end development using React.js, JavaScript, Python, Django and Node.js, along with RESTful API integration and relational database management.</p>
+
+<p>Familiar with object-oriented programming, responsive web development, application testing, debugging, Git and software development life cycle (SDLC). Additionally brings Canadian professional experience in team leadership, operational management, problem-solving and quality-focused environments.</p>
+
+<p>Seeking opportunities in Software Development, React Development, Python Development or IT-related roles, with a strong interest in refreshing technical skills, expanding practical knowledge and growing within the technology industry.</p>
+          
           <p>
           Beyond coding, I'm passionate about collaborative projects. 
           My ventures include Uwin Connect, a platform fostering student communication, and Gro Sense, a sustainable Grocery Management System. 
