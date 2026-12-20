@@ -1,5 +1,5 @@
 import React from "react";
-import CV from "../../assets/Software-Developer-Nency.pdf";
+import CV from "../../assets/Nencyben_Patel_Professional_Resume.pdf";
 
 const CTA = () => {
   return (
