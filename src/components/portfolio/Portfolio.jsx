@@ -21,30 +21,14 @@ const data = [
     title: "PyCharm | Python | Event booking",
     github: "https://github.com/nency1210/event_booking",
     brief: "https://github.com/nency1210/event_booking/tree/main#readme",
-  },
+  }
   {
     id: 3,
-    image: IMG3,
-    title: "React | Node | Zoom meeting schedular",
-    github: "https://github.com/nency1210/Web-Platform",
-
-    brief:
-      "https://github.com/nency1210/Web-Platform/tree/main#readme",
-  },
-  {
-    id: 4,
     image: IMG4,
     title: "University Student Management System",
     github: "https://github.com/AbdulAhadKhan/UWin-Success-Frontend",
     
     brief: "https://github.com/AbdulAhadKhan/UWin-Success-Frontend#readme",
-  },
-  {
-    id: 5,
-    image: IMG5,
-    title: "JavaScript | HTML | Shopping cart APIs",
-    github: "https://github.com/nency1210/Shopping-Cart-API",
-    brief: "https://github.com/nency1210/Shopping-Cart-API#readme",
   }
 ];
 
