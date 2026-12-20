@@ -1,20 +1,20 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.57eea33d.css",
-    "main.js": "/portfolio/static/js/main.12956605.js",
+    "main.js": "/portfolio/static/js/main.63f34509.js",
     "static/media/shopping.jpeg": "/portfolio/static/media/shopping.8254b40688ac98f07cf3.jpeg",
     "static/media/profile3.jpg": "/portfolio/static/media/profile3.0e1b73f7f31030fadeed.jpg",
     "static/media/uwin.jpeg": "/portfolio/static/media/uwin.27af9a533845370789c5.jpeg",
-    "static/media/Nencyben_Patel_Professional_Resume.pdf": "/portfolio/static/media/Nencyben_Patel_Professional_Resume.4d631c12111bea7952d6.pdf",
+    "static/media/Nencyben_Patel_Professional_Resume.pdf": "/portfolio/static/media/Nencyben_Patel_Professional_Resume.4c9c8763640c4966ed6f.pdf",
     "static/media/header-picture2.jpeg": "/portfolio/static/media/header-picture2.88b9e0b0d82b8f448ffb.jpeg",
     "static/media/Grocsite.jpeg": "/portfolio/static/media/Grocsite.efb4d724d47aea03abee.jpeg",
     "static/media/hotair.jpeg": "/portfolio/static/media/hotair.7adfe9122e9ab7fe99b6.jpeg",
     "index.html": "/portfolio/index.html",
     "main.57eea33d.css.map": "/portfolio/static/css/main.57eea33d.css.map",
-    "main.12956605.js.map": "/portfolio/static/js/main.12956605.js.map"
+    "main.63f34509.js.map": "/portfolio/static/js/main.63f34509.js.map"
   },
   "entrypoints": [
     "static/css/main.57eea33d.css",
-    "static/js/main.12956605.js"
+    "static/js/main.63f34509.js"
   ]
 }
